@@ -1,0 +1,70 @@
+.menu {
+    list-style: none;
+    display: flex;
+
+
+
+}
+
+.About {
+    text-decoration: none;
+    color: white;
+    font-size: larger;
+    font-family: 'Courier New', Courier, monospace;
+    margin-left: 50px;
+}
+
+.submenu {
+    display: none;
+    list-style: none;
+    text-align: left;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    background: white;
+    list-style: none;
+    min-width: 200px;
+    padding: 10px;
+
+
+
+}
+
+.dropdown:hover .submenu {
+    display: block;
+
+    /* show when hovering About */
+}
+
+.dropdown {
+    position: relative;
+}
+
+.div1 {
+    background-color: rgb(100, 126, 175);
+    padding: 20px;
+    display: flex;
+
+    justify-content: center;
+
+}
+
+#Wayspring {
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: 40px;
+    color: white;
+    font-weight: lighter;
+
+}
+
+.Abou {
+    text-decoration: none;
+    color: white;
+    font-size: large;
+    color: rgb(110, 110, 196);
+
+}
+
+.About:hover {
+    color: bisque;
+}
